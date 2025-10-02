@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ночной лучь - Выбор телехранителя</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-gradient"></div>
+            <h1 class="main-title">🌙 Ночной лучь</h1>
+            <p class="subtitle">Выберите своего телехранителя</p>
+        </div>
+
+        <div class="loading-container" id="loading">
+            <div class="loading-spinner"></div>
+            <p>Загружаем телехранителей...</p>
+        </div>
+
+        <div class="admins-section" id="admins-section" style="display: none;">
+            <div class="section-header">
+                <h2><i class="fas fa-shield-alt"></i> Доступные телехранители</h2>
+                <span class="status-indicator available"></span>
+            </div>
+            <div class="admins-grid" id="available-admins"></div>
+
+            <div class="section-header">
+                <h2><i class="fas fa-moon"></i> Спящие телехранители</h2>
+                <span class="status-indicator offline"></span>
+            </div>
+            <div class="admins-grid" id="offline-admins"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
